@@ -3,7 +3,13 @@
 씬메이커 설치 파일(Windows·안드로이드)과 업데이트 파일을 내려받는 곳이에요. 소스 코드는 여기에 없어요.
 
 ## 내려받기
-오른쪽 **Releases**에서 최신 버전을 누르고 필요한 파일을 받으세요.
+
+### ⬇️ [Windows 설치 파일 받기 (SceneMaker-Setup.exe, 약 330MB)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Setup.exe)
+
+- [업데이트 패치 받기 (SceneMaker-Update.smpatch)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Update.smpatch) · [apply-update.cmd 받기](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/apply-update.cmd)
+- [안드로이드 앱 등 모든 파일 보기 (최신 Releases)](https://github.com/soundwavekor/scenemaker-download/releases/latest)
+
+설치 파일은 크기가 커서 저장소 파일 목록에는 없고 **Releases**에 올라가 있어요. 위 링크를 누르면 항상 최신 버전을 받아요.
 
 | 파일 | 설명 |
 |---|---|
