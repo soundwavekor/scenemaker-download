@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-### ⬇️ [Windows 설치 파일 받기 (SceneMaker-Setup.exe, 약 330MB)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Setup.exe)
+### ⬇️ [Windows 설치 파일 받기 (SceneMaker-Setup.exe, 약 490MB)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Setup.exe)
 
 - [업데이트 패치 받기 (SceneMaker-Update.smpatch)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Update.smpatch) · [apply-update.cmd 받기](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/apply-update.cmd)
 - [안드로이드 앱 등 모든 파일 보기 (최신 Releases)](https://github.com/soundwavekor/scenemaker-download/releases/latest)
