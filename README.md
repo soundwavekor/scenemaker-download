@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-### ⬇️ [Windows 설치 파일 받기 (SceneMaker-Setup.exe, 약 200MB)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Setup.exe)
+### ⬇️ [Windows 설치 파일 받기 (SceneMaker-Setup.exe, 약 21MB)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Setup.exe)
 
 - [업데이트 패치 받기 (SceneMaker-Update.smpatch)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Update.smpatch) · [업데이트 적용기 받기 (SceneMaker-Update-Apply.exe)](https://github.com/soundwavekor/scenemaker-download/releases/latest/download/SceneMaker-Update-Apply.exe)
 - [안드로이드 앱 등 모든 파일 보기 (최신 Releases)](https://github.com/soundwavekor/scenemaker-download/releases/latest)
@@ -13,7 +13,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| `SceneMaker-Setup.exe` | 설치 파일 (처음 설치할 때, 약 200MB) |
+| `SceneMaker-Setup.exe` | 설치 파일 (처음 설치할 때, 약 21MB) |
 | `SceneMaker-Update.smpatch` | 업데이트 패치 (이미 씬메이커를 설치한 PC용) |
 | `SceneMaker-Update-Apply.exe` | 업데이트 적용기 — 한 번 실행하면 이후 `.smpatch`를 두 번 눌러 업데이트 |
 | `apply-update.cmd` | 패치를 넣어 주는 파일 (예전 방식) |
@@ -21,7 +21,7 @@
 
 ## 처음 설치하는 법 (Windows 10·11)
 `SceneMaker-Setup.exe`를 받아 실행하세요.
-내장 배경음악은 설치 파일 크기를 줄이려고 **처음 들을 때 인터넷에서 받아요**(곡당 1~2초). 한 번 받은 곡은 인터넷 없이도 써요.
+내장 배경음악은 설치 파일 크기를 줄이려고 **처음 들을 때 인터넷에서 받아요**(곡당 1~2초). 한 번 받은 곡은 인터넷 없이도 써요. 자동 자막·군말 자르기에 쓰는 음성 인식 모델(190MB)도 처음 쓸 때 한 번 받아요.
 
 처음 실행할 때 아래 경고가 뜰 수 있어요. 아래 순서대로 누르면 설치돼요.
 
