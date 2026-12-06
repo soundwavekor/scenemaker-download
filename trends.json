@@ -1,0 +1,16 @@
+{
+  "updated": "2026-12-06",
+  "note": "씬메이커 AI 편집이 앱을 열 때마다 받아 쓰는 '요즘 편집 기법' 값. 2026년 쇼츠·유튜브 편집 글 조사: 말 사이 쉼은 더 짧게(일상 대화보다 빠르게), 5~7초마다 화면 변화(화면 당기기), 쇼츠 컷 1.5~3초·첫 1초가 중요, 소리 없이 보는 사람이 많아 자막은 눈에 띄게. 너무 빠른 컷만 이어지면 오히려 이탈하므로 극단적으로 하지 않음.",
+  "sources": [
+    "https://shortzly.com/blog/short-form-video-pacing-editing-guide",
+    "https://olafmotion.com/trends-inspiration/best-youtube-editing-styles-2026/",
+    "https://videoeditingtips.pro/youtube-video-editing-guide/youtube-shorts-editing-guide/",
+    "https://www.veedyou.com/video-editing-trends/",
+    "https://blitzreels.com/blog/youtube-shorts-editing"
+  ],
+  "all": { "duck": 0.32 },
+  "talk": { "minSil": 0.7, "pad": 0.15, "minKeep": 0.7, "punchGap": 5 },
+  "vlog": { "minSil": 0.8, "pad": 0.18, "punchGap": 8, "hookMax": 2.5 },
+  "montage": { "segLen": 4.2, "segLenSpeech": 3, "minSeg": 1.1 },
+  "shorts": { "segLen": 2, "minSeg": 0.6, "maxLen": 58, "subStyle": "yellow" }
+}
